@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "882076240518",
+    "project_id": "bibliotecajogos-73035",
+    "storage_bucket": "bibliotecajogos-73035.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882076240518:android:d553d082d61d401e9d9f07",
+        "android_client_info": {
+          "package_name": "com.example.jogosfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAs7oy2UE5fve8hyBxr2_7bKqVHCLUSylM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
